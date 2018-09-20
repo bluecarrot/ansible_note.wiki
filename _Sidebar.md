@@ -1,1 +1,1 @@
-![](https://progressive.in/wp-content/uploads/2018/01/devops.png)
+![](https://avatars3.githubusercontent.com/u/7391775?s=400&u=c0b83a59a71f10fb6c7107c8b677d0d18749a3a4&v=4)
