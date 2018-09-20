@@ -1,7 +1,6 @@
 Welcome to the ansible_note wiki!
 
 `
-**# ansible.cfg**
 [defaults]
 inventory=inventory
 callback_whitelist=timer
